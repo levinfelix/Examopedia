@@ -1,72 +1,54 @@
-import React, { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import '../styles/StudyMaterials.css';
 
-function StudyMaterials() {
+const S3 = "https://examopedia-study-materials.s3.amazonaws.com";
+
+export default function StudyMaterials() {
   const [books, setBooks] = useState([]);
-  const [selectedSubject, setSelectedSubject] = useState('All');
+  const [subject, setSubject] = useState("All");
 
   useEffect(() => {
-    async function fetchBooks() {
-      try {
-        const response = await fetch('/pdf/metadata.json');
-        const data = await response.json();
-
-        const allBooks = data.map((book) => ({
-          ...book,
-          downloadURL: `/pdf/${book.file}`,
-          fileType: 'pdf',
-        }));
-
-        setBooks(allBooks);
-      } catch (error) {
-        console.error('Error fetching metadata:', error);
-      }
-    }
-
-    fetchBooks();
+    fetch("/metadata.json")
+      .then(r => r.json())
+      .then(setBooks)
+      .catch(console.error);
   }, []);
 
-  const handleBookClick = (book) => {
-    window.open(book.downloadURL, '_blank'); // Open in new tab
+  const list =
+    subject === "All" ? books : books.filter(b => b.subject === subject);
+
+  const open = ({ file }) => {
+    const [dir, name] = file.split('/');
+    window.open(`${S3}/pdf/${dir}/${encodeURIComponent(name)}`, "_blank");
   };
-
-
-
-  const subjectChange = (event) => {
-    setSelectedSubject(event.target.value);
-  };
-
-  const filteredBooks = selectedSubject === 'All'
-    ? books
-    : books.filter(book => book.subject === selectedSubject);
 
   return (
     <div className="study-materials-container">
-      <h2>Availavle Study Materials</h2>
+      <h2>Study Materials</h2>
+
       <select
-        onChange={subjectChange}
-        value={selectedSubject}
         className="subject-selection"
+        value={subject}
+        onChange={e => setSubject(e.target.value)}
       >
-        <option value="All">All</option>
-        <option value="Physics">Physics</option>
-        <option value="Chemistry">Chemistry</option>
-        <option value="Biology">Biology</option>
-        <option value="PyQp">PyQp</option>
+        {["All", "Physics", "Chemistry", "Biology", "PyQp"].map(s =>
+          <option key={s} value={s}>{s}</option>
+        )}
       </select>
+
       <div className="book-selection">
-        {filteredBooks.map((book) => (
+        {!list.length && <p>No study materials available.</p>}
+
+        {list.map(b =>
           <button
-            key={book.id}
+            key={b.id}
             className="book-button"
-            onClick={() => handleBookClick(book)} // Directly opens in new tab
+            onClick={() => open(b)}
           >
-            {book.title}
+            {b.title}
           </button>
-        ))}
+        )}
       </div>
     </div>
   );
 }
-
-export default StudyMaterials;

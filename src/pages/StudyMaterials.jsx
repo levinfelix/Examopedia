@@ -42,7 +42,7 @@ function StudyMaterials() {
 
   return (
     <div className="study-materials-container">
-      <h2>Study Materials</h2>
+      <h2>Availavle Study Materials</h2>
       <select
         onChange={subjectChange}
         value={selectedSubject}

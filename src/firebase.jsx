@@ -1,20 +1,19 @@
-// Import the functions you need from the SDKs you need
+// src/firebase.jsx
 import { initializeApp } from 'firebase/app';
 import { getFirestore } from 'firebase/firestore';
-import { getAuth } from 'firebase/auth'; // Import getAuth
+import { getAuth } from 'firebase/auth';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAGzYgTv3bE66aFlNYW9cmyTT16mzoVXDk",
-  authDomain: "examopedia-f1987.firebaseapp.com",
-  projectId: "examopedia-f1987",
-  storageBucket: "examopedia-f1987.firebasestorage.app",
-  messagingSenderId: "745711233872",
-  appId: "1:745711233872:web:56ec16d00dc0562cedda55",
-  measurementId: "G-1CQZKXFGXQ"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APP_ID,
+  measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID,
 };
 
-// Initialize Firebase
-
 const app = initializeApp(firebaseConfig);
+
 export const db = getFirestore(app);
 export const auth = getAuth(app);

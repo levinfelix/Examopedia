@@ -1,0 +1,42 @@
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  color: white;
+}
+
+.study-materials-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: rgba(0, 0, 128, 0.9);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.book-selection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.book-button {
+  padding: 10px 15px;
+  margin: 5px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.book-button:hover {
+  background-color: grey;
+}
+
+.study-materials-container select.subject-selection { /* Specificity added */
+  display: block; /* Added display: block; */
+  margin: 15px auto; /* Changed margin */
+  padding: 10px;
+}

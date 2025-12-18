@@ -1,0 +1,109 @@
+/* src/styles/Start.css */
+
+.start-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: grey;
+  }
+  
+  .start-container {
+    background-color: rgba(0, 0, 128, 0.9);
+    padding: 30px;
+    border-radius: 8px;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    position: relative;
+  }
+  
+  .question-number {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 10px; /* Add some space below */
+    font-weight: bold;
+  }
+  
+  .options-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+  
+  .option-item {
+    padding: 15px 20px;
+    margin: 10px 0;
+    background-color: black;
+    color:white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .option-item:hover {
+    background-color: grey;
+    color: black;
+    transform: scale(1.02);
+  }
+  
+  .navigation {
+    margin-top: 20px;
+  }
+  
+  .navigation button {
+    padding: 10px 15px;
+    margin: 0 10px;
+    cursor: pointer;
+  }
+  
+  .option-item.selected {
+    background-color: #cce7fd;
+  }
+  
+  .option-item.correct {
+    background-color: #a5d6a7; /* Green for correct */
+  }
+  
+  .option-item.incorrect {
+    background-color: #ef9a9a; /* Red for incorrect */
+  }
+  
+
+  .finish-quiz-box {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .finish-quiz-box button {
+    padding: 10px 20px;
+    background-color:white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .finish-quiz-box button:hover {
+    background-color: grey;
+    
+  }
+  
+  .final-score {
+    color:black;
+    border-radius: 10px;
+    background-color: lightgreen;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: bold;
+  }

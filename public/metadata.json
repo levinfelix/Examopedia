@@ -1,0 +1,98 @@
+[
+    {
+      "id": "phy1",
+      "title": "Arihant Physics 34 Years",
+      "subject": "Physics",
+      "file": "phy/Arihant Physics 34 Years.pdf"
+    },
+    {
+      "id": "phy2",
+      "title": "Dc Objective Physics v1",
+      "subject": "Physics",
+      "file": "phy/Dc Objective Physics v1.pdf"
+    },
+    {
+      "id": "phy3",
+      "title": "Dc Objective Physics v2",
+      "subject": "Physics",
+      "file": "phy/Dc Objective Physics v2.pdf"
+    },
+    {
+      "id": "phy4",
+      "title": "MTG 26 Years AIIMS Physics",
+      "subject": "Physics",
+      "file": "phy/MTG 26 Years AIIMS Physics.pdf"
+    },
+    {
+      "id": "phy5",
+      "title": "MTG 33 Years NEET Physics",
+      "subject": "Physics",
+      "file": "phy/MTG 33 Years NEET Physics.pdf"
+    },
+    {
+      "id": "phy6",
+      "title": "MTG 33 Years NEET Physics",
+      "subject": "Physics",
+      "file": "phy/MTG 33 Years NEET Physics.pdf"
+    },
+    {
+      "id": "chem1",
+      "title": "Arihant Chemistry 20 Years",
+      "subject": "Chemistry",
+      "file": "chem/Arihant Chemistry 20 Years.pdf"
+    },
+    {
+      "id": "chem2",
+      "title": "Arihant Chemistry 34 Years",
+      "subject": "Chemistry",
+      "file": "chem/Arihant Chemistry 34 Years.pdf"
+    },
+    {
+      "id": "chem3",
+      "title": "MTG 26 Years AIIMS Chemistry",
+      "subject": "Chemistry",
+      "file": "chem/MTG 26 Years AIIMS Chemistry.pdf"
+    },
+    {
+      "id": "chem4",
+      "title": "MTG 33 Years NEET Chemistry",
+      "subject": "Chemistry",
+      "file": "chem/MTG 33 Years NEET Chemistry.pdf"
+    },
+    {
+      "id": "chem5",
+      "title": "MTG Chemistry fingertips",
+      "subject": "Chemistry",
+      "file": "chem/MTG Chemistry fingertips.pdf"
+    },
+    {
+      "id": "bio1",
+      "title": "Arihant Biology 34 Years",
+      "subject": "Biology",
+      "file": "bio/Arihant Biology 34 Years.pdf"
+    },
+    {
+      "id": "bio2",
+      "title": "Master The NCERT for NEET Biology - Vol.1",
+      "subject": "Biology",
+      "file": "bio/Master The NCERT for NEET Biology - Vol.1.pdf"
+    },
+    {
+      "id": "bio3",
+      "title": "Master The NCERT for NEET Biology - Vol.2",
+      "subject": "Biology",
+      "file": "bio/Master The NCERT for NEET Biology - Vol.2.pdf"
+    },
+    {
+      "id": "bio4",
+      "title": "MTG 33 Years NEET Biology",
+      "subject": "Biology",
+      "file": "bio/MTG 33 Years NEET Biology.pdf"
+    },
+    {
+      "id": "pyqp1",
+      "title": "Allen 11 yr Previous Year Question Paper",
+      "subject": "PyQp",
+      "file": "PYQP/Allen11yrs.pdf"
+    }
+  ]
